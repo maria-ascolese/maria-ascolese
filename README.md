@@ -1,6 +1,6 @@
 # Hi, I'm Maria 🤠
 
-I'm a data scientist, R and Python developer, and co-founder & CTO of **[Nami - Data Intelligence](https://namidi.it)** — a data consultancy based in Milan, Italy.
+I'm a data scientist, R and Python developer, and co-founder & CTO of **[Nami - Data Intelligence](https://namidi.it)**, a data consultancy based in Milan, Italy.
 
 My work sits at the intersection of rigorous data science and creative thinking. I believe the best analysis is the one that reveals something nobody had thought to look for.
 
@@ -8,11 +8,11 @@ My work sits at the intersection of rigorous data science and creative thinking.
 
 ## What I do
 
-- **Data Science & ML** — statistical modeling, machine learning pipelines, NLP, and text analysis in R and Python
-- **Political Analytics** — media monitoring, sentiment analysis, and public opinion research for campaigns and institutions
-- **Data Visualization** — turning complex data into clear, beautiful, and actionable communication
-- **Business Intelligence** — KPI design, dashboards, and strategic reporting for organizations across industries
-- **AI & Automation** — integrating LLMs and generative pipelines into marketing and communication workflows
+- **Data Science & ML** - statistical modeling, machine learning pipelines, NLP, and text analysis in R and Python
+- **Political Analytics** - media monitoring, sentiment analysis, and public opinion research for campaigns and institutions
+- **Data Visualization** - turning complex data into clear, beautiful, and actionable communication
+- **Business Intelligence** - KPI design, dashboards, and strategic reporting for organizations across industries
+- **AI & Automation** - integrating LLMs and generative pipelines into marketing and communication workflows
 
 ---
 
@@ -32,9 +32,9 @@ I write about data science and its creative side: visualization, NLP, political 
 
 Latest posts on [maria-ascolese.github.io/blog](https://maria-ascolese.github.io/blog/):
 
-- [How to Measure the Unmeasurable](https://maria-ascolese.github.io/blog/how-to-measure-the-unmeasurable/) — proxy variables and creative analytics
-- [When the Data Reveals the Unexpected](https://maria-ascolese.github.io/blog/when-data-reveals-the-unexpected/) — hidden patterns in human behavior
-- [What Does a Data Scientist Actually Do in a Political Campaign?](https://maria-ascolese.github.io/blog/what-does-a-data-scientist-do-in-a-political-campaign/) — the real work, from the inside
+- [How to Measure the Unmeasurable](https://maria-ascolese.github.io/blog/how-to-measure-the-unmeasurable/) - proxy variables and creative analytics
+- [When the Data Reveals the Unexpected](https://maria-ascolese.github.io/blog/when-data-reveals-the-unexpected/) - hidden patterns in human behavior
+- [What Does a Data Scientist Actually Do in a Political Campaign?](https://maria-ascolese.github.io/blog/what-does-a-data-scientist-do-in-a-political-campaign/) - the real work, from the inside
 
 ---
 
